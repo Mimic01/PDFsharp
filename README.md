@@ -1,4 +1,12 @@
-﻿# PDFsharp & MigraDoc 6
+﻿> **About this fork**
+>
+> This branch, `mit/6.2.4`, is the last MIT-licensed release of PDFsharp & MigraDoc: empira's tag `v6.2.4`
+> (commit `9c3863a`). From 6.5.0 on, upstream is dual-licensed AGPL-3.0 or commercial.
+>
+> **Do not merge upstream changes made after 6.2.4 into this branch: they are AGPL.** Fixes made here stay MIT.
+> The branch `upstream-agpl` mirrors empira's `master` as it was forked, for reference only.
+
+# PDFsharp & MigraDoc 6
 
 Version **6.2.4**  
 Published **2026-01-06**
